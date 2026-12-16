@@ -1,0 +1,6 @@
+{
+  "name": "mias-winter-wonderland",
+  "private": true,
+  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "dependencies": { "next": "^16", "react": "^19", "react-dom": "^19" }
+}
